@@ -1,4 +1,4 @@
-Nature Store adalah aplikasi berbasis web yang berfungsi untuk menjual berbagai jenis peralatan dan makanan untuk hewan peliharaan. 
+Coretan Mahasiswa adalah aplikasi berbasis web yang berfungsi untuk mengumpulkan hasil karya Mahasiswa. 
 
 # Roadmap
 ![t-1](https://user-images.githubusercontent.com/80904116/120090688-9b1da600-c12e-11eb-925a-267fcc9bc30b.PNG)
